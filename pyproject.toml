@@ -1,0 +1,18 @@
+[project]
+name = "lottery-ai"
+version = "0.0.1"
+description = "Advanced Lottery Prediction Engine using ARIMA, LSTM, and Financial Indicators"
+requires-python = ">=3.11, <3.13"
+dependencies = [
+    "numpy",
+    "pandas",
+    "openpyxl",
+    "statsmodels",
+    "scikit-learn",
+    "xgboost",
+    "tensorflow",
+]
+
+[tool.uv]
+# This prevents the "Unable to determine which files to ship" error
+package = false
