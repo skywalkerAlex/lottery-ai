@@ -1,0 +1,10 @@
+
+uv.lock
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+.venv/
+dist/
+build/

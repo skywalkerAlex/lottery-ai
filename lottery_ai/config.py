@@ -6,7 +6,7 @@ class LotteryConfig:
     history_size: int = 20
     total_balls: int = 7
     max_number: int = 49
-    data_folder: str = "Lotto"
+    data_folder: str = "data/Lotto"
 
     monte_carlo_sims: int = 30000
     lstm_epochs: int = 30
